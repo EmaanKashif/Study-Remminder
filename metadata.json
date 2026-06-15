@@ -1,0 +1,6 @@
+{
+  "name": "Study Reminder",
+  "description": "A sleek, modern study planner and reminder app for students to manage exam countdowns, study timers, and task milestones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
